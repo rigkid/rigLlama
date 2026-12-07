@@ -1,0 +1,24 @@
+{
+  "name": "rigLlama",
+  "url": "https://github.com/rigkid/rigLlama.git",
+  "ref": "main",
+  "version": "0.1.0",
+  "author": "Rigkid",
+  "license": "MIT Rigkid Contributors",
+  "description": "Local LLM leaf: registers a llama.cpp backend on rigLlm. Pinned prebuilt llama-server deployed next to the app, run out of process.",
+  "dependencies": [
+    {
+      "name": "rigLlm",
+      "url": "https://github.com/rigkid/rigLlm.git",
+      "ref": "main"
+    },
+    {
+      "name": "rigAcp",
+      "url": "https://github.com/rigkid/rigAcp.git",
+      "ref": "main"
+    }
+  ],
+  "include_paths": [
+    "src"
+  ]
+}

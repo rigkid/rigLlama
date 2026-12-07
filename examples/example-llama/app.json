@@ -1,0 +1,12 @@
+{
+  "name": "example-llama",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Headless smoke / CLI for rigLlama (local llama.cpp)",
+  "window": { "width": 640, "height": 360, "title": "example-llama" },
+  "dependencies": [
+    { "name": "rigLlmComponent", "url": "https://github.com/rigkid/rigLlmComponent.git", "ref": "main" },
+    { "name": "rigLlm", "url": "https://github.com/rigkid/rigLlm.git", "ref": "main" },
+    { "name": "rigLlama", "url": "https://github.com/rigkid/rigLlama.git", "ref": "main" }
+  ]
+}
