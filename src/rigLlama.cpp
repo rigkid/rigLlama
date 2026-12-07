@@ -27,7 +27,8 @@ void rigLlama::setup() {
 	}
 	if (auto* engine = getEngine()) {
 		if (auto* settings = engine->getSettingsManager()) {
-			settings->registerPreferences("rigLlama.prefs", "rigLlama", &m_prefs);
+			settings->registerPreferences(
+				"rigLlama.prefs", "rigLlama", &m_prefs, [this]() { refresh(); }, "AI");
 			settings->clearDirty();
 		}
 	}
