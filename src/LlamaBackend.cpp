@@ -281,6 +281,10 @@ std::string LlamaBackend::resolveModel(const Library& lib, const std::string& re
 			return path;
 		}
 	}
+	const fs::path direct(want);
+	if (direct.is_absolute() && fs::is_regular_file(direct, ec)) {
+		return direct.string();
+	}
 	why = "Model '" + want + "' not found in " + lib.modelsDir;
 	return {};
 }
